@@ -1,0 +1,72 @@
+firm_id,group_id,regulator,sector,size,uses_ml,apps_poc,apps_rnd,apps_pilot,apps_deployed,apps_critical,apps_1y,apps_3y,has_strategy
+F015,F015,Bank,Banking,medium,N,0,0,0,0,0,0,3,N
+F007,F007,Bank,Banking,large,N,0,0,0,0,0,2,3,N
+F026,F026,Bank,Banking,small,N,0,0,0,0,0,0,2,N
+F031,F031,Bank,Insurance,medium,Y,26,0,0,0,0,,55,N
+F002,F002,Bank,Banking,large,Y,0,2,0,17,3,23,28,Y
+F019,F019,Bank,Banking,large,Y,0,0,2,8,1,12,12,Y
+F049,F049,Bank,"FMIs, payments and other",medium,Y,0,0,1,4,0,9,15,Y
+F067,F067,FCA,Non-bank lending,large,Y,0,0,0,6,0,11,20,Y
+F008,F008,Bank,Banking,medium,N,0,0,0,0,0,0,2,N
+F048,F048,Bank,"FMIs, payments and other",large,Y,0,0,1,3,1,8,19,Y
+F040,F040,Bank,Insurance,large,Y,0,4,12,15,15,48,92,Y
+F055,F055,FCA,"FMIs, payments and other",large,Y,0,0,0,1,0,1,2,Y
+F052,F052,FCA,"FMIs, payments and other",medium,Y,0,0,0,3,1,7,13,N
+F027,F027,Bank,Banking,large,N,0,0,0,0,0,1,5,N
+F010,F010,Bank,Banking,large,Y,1,0,1,5,0,7,7,N
+F013,F013,Bank,Banking,medium,N,0,0,0,0,0,0,4,N
+F011,F011,Bank,Banking,large,Y,4,2,6,31,8,56,143,Y
+F037,F037,Bank,Insurance,small,Y,0,0,0,15,3,27,79,Y
+F041,F041,Bank,Insurance,small,Y,3,0,0,24,8,67,127,N
+F001,F001,Bank,Banking,small,Y,1,0,0,12,1,20,24,Y
+F017,F017,Bank,Banking,medium,Y,21,19,11,104,57,312,399,Y
+F038,F038,Bank,Insurance,medium,Y,12,4,19,61,30,245,669,Y
+F023,F023,Bank,Banking,medium,N,0,0,0,0,0,0,4,
+F053,F053,FCA,"FMIs, payments and other",large,N,0,0,0,0,0,0,,N
+F035,F035,Bank,Insurance,medium,Y,0,0,0,4,0,5,13,Y
+F036,F036,Bank,Insurance,large,Y,2,5,8,6,16,,105,N
+F034,F034,Bank,Insurance,medium,Y,0,2,6,6,2,24,44,Y
+F006,F005,Bank,Banking,small,N,0,0,0,0,0,0,3,
+F033,F033,Bank,Insurance,medium,Y,6,0,0,0,0,6,17,Y
+F009,F009,Bank,Banking,large,Y,5,6,10,44,17,150,363,Y
+F003,F003,Bank,Banking,medium,N,0,0,0,0,0,,4,N
+F032,F032,Bank,Insurance,medium,Y,0,0,0,8,1,12,16,Y
+F005,F005,Bank,Banking,large,Y,0,1,1,41,16,100,111,Y
+F070,F070,FCA,Non-bank lending,medium,N,0,0,0,0,0,,3,N
+F018,F018,Bank,Banking,large,N,0,0,0,0,0,0,3,N
+F059,F059,FCA,Investment and capital markets,large,Y,0,0,0,3,0,3,4,Y
+F051,F051,Bank,"FMIs, payments and other",large,Y,0,0,0,2,0,3,6,Y
+F016,F016,Bank,Banking,large,Y,0,1,1,7,4,18,25,Y
+F046,F046,Bank,"FMIs, payments and other",medium,N,0,0,0,1,0,1,1,Y
+F071,F071,FCA,Non-bank lending,large,N,0,0,0,0,0,0,1,N
+F030,F030,Bank,Insurance,large,Y,4,1,7,22,8,42,101,Y
+F024,F023,Bank,Banking,medium,N,0,0,0,0,0,,0,N
+F061,F061,FCA,Investment and capital markets,large,Y,4,2,8,15,4,64,129,Y
+F054,F054,FCA,"FMIs, payments and other",large,Y,0,0,0,3,0,3,6,Y
+F012,F012,Bank,Banking,medium,Y,0,1,2,11,3,24,70,Y
+F056,F056,FCA,"FMIs, payments and other",large,N,0,0,0,0,0,0,4,N
+F050,F050,Bank,"FMIs, payments and other",large,Y,3,1,1,13,0,21,54,Y
+F020,F020,Bank,Banking,large,N,,,,,,1,3,N
+F063,F063,FCA,Investment and capital markets,large,Y,,,,,,1,3,N
+F021,F021,Bank,Banking,large,N,0,0,0,0,0,0,1,N
+F004,F003,Bank,Banking,medium,N,0,0,0,0,0,0,4,N
+F042,F042,Bank,Insurance,medium,Y,0,0,2,10,1,18,51,Y
+F065,F065,FCA,Investment and capital markets,large,N,0,0,0,0,0,2,2,N
+F058,F058,FCA,Investment and capital markets,large,N,0,0,0,0,0,0,3,Y
+F064,F064,FCA,Investment and capital markets,large,N,0,0,0,8,0,14,16,
+F066,F066,FCA,Investment and capital markets,small,Y,0,0,1,3,0,,10,N
+F060,F060,FCA,Investment and capital markets,medium,N,0,0,0,0,0,1,3,N
+F062,F062,FCA,Investment and capital markets,large,Y,0,0,0,2,0,2,3,Y
+F043,F043,Bank,Insurance,large,N,0,0,0,0,0,,3,N
+F057,F057,FCA,Investment and capital markets,large,N,0,0,0,4,0,5,,Y
+F014,F013,Bank,Banking,large,Y,5,1,4,8,8,37,102,
+F039,F039,Bank,Insurance,large,Y,4,0,0,0,0,6,10,N
+F029,F029,Bank,Insurance,large,Y,0,0,1,8,3,22,35,Y
+F069,F069,FCA,Non-bank lending,large,N,0,0,0,0,0,0,1,N
+F025,F025,Bank,Banking,medium,N,0,0,0,0,0,0,1,N
+F028,F028,Bank,Banking,large,N,0,0,0,0,0,2,5,N
+F047,F047,Bank,"FMIs, payments and other",large,N,0,0,0,0,0,0,4,Y
+F022,F022,Bank,Banking,large,Y,2,7,8,11,18,80,236,Y
+F068,F068,FCA,Non-bank lending,large,N,0,0,0,0,0,3,5,N
+F045,F045,Bank,"FMIs, payments and other",large,Y,0,0,0,1,0,1,1,Y
+F044,F044,Bank,"FMIs, payments and other",large,Y,0,0,2,5,4,12,17,Y

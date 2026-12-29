@@ -1,0 +1,1 @@
+rows read: 71; headline: 43 of 71 = 60.563 percent (whole percent 61); switches: user_definition=any_application, share_base=all_respondents, weights=none, unit=response, stage_share=pooled, median_base=users, growth=ratio_of_medians, strategy_base=users

@@ -1,0 +1,13 @@
+choice	value	options	place in the report
+user_definition	any_application	any_application | self_report	Executive summary and section 2.1: 'using or developing ML applications'; Chart 1 legend 'Use ML'. any_application: at least one application at any of the five stages of section 2.2 (stage (i) counts as developing). self_report: the yes/no column uses_ml. The questionnaire is not published.
+share_base	all_respondents	all_respondents | answered	Executive summary: 'firms that responded to the survey'; section 1.2: 71 responses. answered: only firms whose answer to the use question is not blank.
+weights	none	none | inverse_response_rate	No weighting is stated; section 1.2 says the sample is not representative. inverse_response_rate weights each firm by sent over responded for its regulator (diagnostic only).
+unit	response	response | one_per_group	Section 1.2 counts responses (71). The report says nothing on several firms of one corporate group. one_per_group: one unit per group_id, a user if any member is.
+stage_share	pooled	pooled | mean_of_firm_shares	Section 2.2 and Charts 3 and 4: the share 'of ML applications' in deployment (share of applications, pooled over firms).
+median_base	users	users | all_respondents	Chart 2, 'Median number of ML applications'; the base is not stated.
+growth	ratio_of_medians	ratio_of_medians | median_of_ratios	Section 2.1: the median number of applications 'expected to increase' over the next three years, overall and for insurance; the method is not stated.
+strategy_base	users	users | all_respondents	Executive summary: the strategy share is of 'respondents that use ML'; section 3.1 and Figure 1: of 'respondents in the 2022 survey'. The report states both.
+rounding	whole_percent_half_up		All charts print whole percents.
+sectors	the five sectors of Table A		Table A, section 1.2: the five sectors of the survey and report.
+stage_groups	in_deployment = deployed + critical; pre_deployment = proof-of-concept + R&D		Section 2.2: 'in deployment' = stages (iv) deployed and (v) critical; 'pre-deployment' = stages (i) and (ii).
+file layout	one row per response; columns mapped in settings.json		Section 1.2 (71 responses); the questionnaire is not published

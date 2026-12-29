@@ -1,0 +1,72 @@
+Frozen note, study 1475, "Machine learning in UK financial services" (Bank of England and Financial Conduct Authority, web report of 11 October 2022).
+Written before any code ran. Clock (from the command date): Tue Dec 29 04:22:48 PST 2026
+
+ROUTE. Route 3 of the round note of 28 December: the survey answers are private (answers of regulated firms to their supervisors; the report
+says results are "anonymised and aggregated", section 1.2). Code of ours from the report's described steps to the headline and the shares of
+the main charts, run only on made-up files. Level sought: 4, mark "our code, never run on the authors' data". No real input exists.
+
+SEARCH (step 1, 29 December 2026): gh search repos "machine learning in UK financial services" (0), gh search repos "boe fca machine learning
+survey 2022" (0), tools/datacite_search.py on row 1475 (0 candidates). The intake of 22 December searched the publisher, GitHub, Zenodo,
+Hugging Face and the web (nothing). Nothing new.
+
+MAIN NUMBER. "Overall, 72% of firms that responded to the survey reported using or developing ML applications" (executive summary; section
+2.1; Chart 1 title "72% of firms that responded already use or are developing ML"). Base: the 71 responding firms (section 1.2: "168 firms
+received the questionnaire and 71 submitted responses").
+Step that makes it (as the report describes it): count the responding firms that report using or developing ML, divide by all responding
+firms, whole percent. Chart 1 shows the same count by the five sectors of Table A (section 1.2).
+
+SIDE OUTPUTS coded (same file of firm answers):
+ S1 Chart 1: count of users and non-users by sector (Table A sectors).
+ S2 Charts 3 and 4: share of ML applications at each of the five stages of section 2.2, all firms and by sector; "in deployment" = stages
+    (iv)+(v) (section 2.2: "79% ... 65% ... deployed across a considerable share ... a further 14% ... critical"); "pre-deployment" = stages
+    (i)+(ii) (section 2.2: "10% in 2022", which with 65+14 leaves 11% for the pilot stage (iii)).
+ S3 Chart 2: median number of ML applications per firm now, in one year and in three years, all and by sector; the "3.5 times" = median in
+    three years over median now; the insurance "+163%" read the same way (ratio of medians minus one).
+ S4 Figure 1: share with an overall ML strategy, all and by sector.
+
+MATCH RULE (only for tests on the report's own printed numbers; no target goes in code/ or in the made-up generator): within 4 percent in levels
+and the same direction; AND, when the number has one or two digits or the band would also pass a wrong variant or "no effect", it must round to
+the printed digits. Both conditions hold together. For counts: equal.
+
+TESTS ON PRINTED NUMBERS (test/ only, answer 19 and study 295: a test, not a level):
+ T1 Chart 1 counts read by eye (users 18,12,8,8,5 = 51 from the alt text; respondents 28,15,13,10,5 = 71 read off the bars): users over
+    respondents through our code's share function must round to 72, and the sector respondent counts must add to 71 (section 1.2).
+ T2 Section 1.2: 51 + 20 = 71 responses; 48+17+8 = 73 Bank firms; 73 + 95 = 168 sent. Counts must add.
+ T3 Section 2.2: 65 + 14 = 79 (deployment), and 10 + 11 + 79 = 100 with pilot inferred at 11: arithmetic on printed numbers, a consistency
+    check only.
+ T4 Figure 1 bases (diagnostic): which base (ML users of Chart 1, or all respondents of Chart 1) can give each printed sector share as a whole
+    number over a whole base. Expected to show that no single base fits all (non-bank lending 83% cannot be k/5). Reported, not tuned.
+
+OPEN CHOICES (each a named switch in code/settings.json, default first, with its place):
+ C1 user_definition: "any_application" = a firm counts as using or developing ML when it reports at least one ML application at any of the five
+    stages (section 2.2 counts applications by stage; stage (i) proof-of-concept is "developing"). Option "self_report" = the answer to a direct
+    yes/no question, if the file has one. The questionnaire is not published; Chart 1's legend says "Use ML", the text "using or developing".
+ C2 share_base: "all_respondents" (71; "firms that responded to the survey", executive summary). Option "answered" = only firms with a
+    non-blank answer to the use question.
+ C3 weights: "none" (no weighting is stated anywhere; section 1.2 warns the sample is not representative). Option "inverse_response_rate" =
+    weight each firm by the inverse of its regulator's response rate (Bank 51 of 73, FCA 20 of 95, section 1.2), read from the settings, a
+    diagnostic only.
+ C4 unit: "response" (each of the 71 responses is one firm, section 1.2 counts responses). Option "one_per_group" = collapse responses of one
+    corporate group (column group_id) into one, counted as a user if any member is. The report says nothing on groups.
+ C5 stage_share: "pooled" = applications at a stage summed over firms over all applications summed ("79% of ML applications", section 2.2).
+    Option "mean_of_firm_shares".
+ C6 median_base: "users" = median over firms that use ML (Chart 2 counts applications; a non-user has none now). Option "all_respondents"
+    (non-users enter with zero now and their planned numbers later). The report does not say.
+ C7 growth: "ratio_of_medians" (median in three years over median now; insurance 52.5/20 read off Chart 2 gives +163%). Option
+    "median_of_ratios" (firms with at least one application now).
+ C8 strategy_base: "users" (executive summary: "respondents that use ML (79%)"). Option "all_respondents" (section 3.1: "respondents in the
+    2022 survey (79%)"). The report states both.
+ C9 rounding: whole percent, half up (all charts print whole percents).
+ C10 sector: the five sectors of Table A, coded in the file's sector column; firms with a blank or unknown sector are kept in "All" and listed.
+
+FILE LAYOUT ASSUMED (the real file is private and its names unknown; columns mapped in settings): firm_id, group_id, regulator (Bank/FCA), sector
+(Table A), size (small/medium/large; section 1.2 mentions size, not used in any printed share), uses_ml (Y/N/blank), apps_poc, apps_rnd,
+apps_pilot, apps_deployed, apps_critical (counts now; blank = not answered), apps_1y, apps_3y (expected totals), has_strategy (Y/N/blank).
+71 rows, one per response.
+
+TESTS THAT MUST FAIL (planted errors on the made-up files): P1 base = users instead of respondents (wrong filter); P2 a firm with only
+proof-of-concept applications dropped from users (wrong definition filter); P3 stage share as mean of firm shares while the switch says pooled
+(wrong aggregation); P4 sector taken from the wrong column (wrong key); P5 median of ratios while the switch says ratio of medians.
+
+WHAT I HAD SEEN BEFORE WRITING: the whole report text, Chart 1 (counts by eye, sum 51 of 71 = 71.8 percent), Charts 2, 3, 4 and Figure 1
+images and the alt texts. No code had run.

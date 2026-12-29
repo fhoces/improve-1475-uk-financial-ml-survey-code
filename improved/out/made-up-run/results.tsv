@@ -1,0 +1,88 @@
+output	group	item	value	n
+headline	All	share using or developing ML (percent)	60.563	71
+headline	All	share, whole percent	61	71
+headline	All	users	43	71
+chart1	Banking	users	12	28
+chart1	Banking	non_users	16	28
+chart1	Insurance	users	14	15
+chart1	Insurance	non_users	1	15
+chart1	Non-bank lending	users	1	5
+chart1	Non-bank lending	non_users	4	5
+chart1	Investment and capital markets	users	6	10
+chart1	Investment and capital markets	non_users	4	10
+chart1	FMIs, payments and other	users	10	13
+chart1	FMIs, payments and other	non_users	3	13
+chart1	(other or blank)	users	0	0
+chart1	(other or blank)	non_users	0	0
+stages	All	apps_poc	9.671	
+stages	All	apps_rnd	5.540	
+stages	All	apps_pilot	10.798	
+stages	All	apps_deployed	52.113	
+stages	All	apps_critical	21.878	
+stages	All	in_deployment	73.991	
+stages	All	pre_deployment	15.211	
+stages	Banking	apps_poc	6.964	
+stages	Banking	apps_rnd	7.143	
+stages	Banking	apps_pilot	8.214	
+stages	Banking	apps_deployed	53.393	
+stages	Banking	apps_critical	24.286	
+stages	Banking	in_deployment	77.679	
+stages	Banking	pre_deployment	14.107	
+stages	Insurance	apps_poc	14.467	
+stages	Insurance	apps_rnd	4.061	
+stages	Insurance	apps_pilot	13.959	
+stages	Insurance	apps_deployed	45.431	
+stages	Insurance	apps_critical	22.081	
+stages	Insurance	in_deployment	67.513	
+stages	Insurance	pre_deployment	18.528	
+stages	Non-bank lending	apps_poc	0.000	
+stages	Non-bank lending	apps_rnd	0.000	
+stages	Non-bank lending	apps_pilot	0.000	
+stages	Non-bank lending	apps_deployed	100.000	
+stages	Non-bank lending	apps_critical	0.000	
+stages	Non-bank lending	in_deployment	100.000	
+stages	Non-bank lending	pre_deployment	0.000	
+stages	Investment and capital markets	apps_poc	7.407	
+stages	Investment and capital markets	apps_rnd	3.704	
+stages	Investment and capital markets	apps_pilot	16.667	
+stages	Investment and capital markets	apps_deployed	64.815	
+stages	Investment and capital markets	apps_critical	7.407	
+stages	Investment and capital markets	in_deployment	72.222	
+stages	Investment and capital markets	pre_deployment	11.111	
+stages	FMIs, payments and other	apps_poc	5.882	
+stages	FMIs, payments and other	apps_rnd	1.961	
+stages	FMIs, payments and other	apps_pilot	9.804	
+stages	FMIs, payments and other	apps_deployed	70.588	
+stages	FMIs, payments and other	apps_critical	11.765	
+stages	FMIs, payments and other	in_deployment	82.353	
+stages	FMIs, payments and other	pre_deployment	7.843	
+medians	All	now	12.000	43
+medians	All	in_1y	16.000	43
+medians	All	in_3y	24.500	43
+medians	All	growth_3y	2.042	43
+medians	Banking	now	24.000	12
+medians	Banking	in_1y	30.500	12
+medians	Banking	in_3y	86.000	12
+medians	Banking	growth_3y	3.583	12
+medians	Insurance	now	17.000	14
+medians	Insurance	in_1y	23.000	14
+medians	Insurance	in_3y	53.000	14
+medians	Insurance	growth_3y	3.118	14
+medians	Non-bank lending	now	6.000	1
+medians	Non-bank lending	in_1y	11.000	1
+medians	Non-bank lending	in_3y	20.000	1
+medians	Non-bank lending	growth_3y	3.333	1
+medians	Investment and capital markets	now	4.000	6
+medians	Investment and capital markets	in_1y	5.000	6
+medians	Investment and capital markets	in_3y	10.000	6
+medians	Investment and capital markets	growth_3y	2.500	6
+medians	FMIs, payments and other	now	3.500	10
+medians	FMIs, payments and other	in_1y	5.000	10
+medians	FMIs, payments and other	in_3y	9.500	10
+medians	FMIs, payments and other	growth_3y	2.714	10
+strategy	All	share with overall ML strategy	82.927	41
+strategy	Banking	share with overall ML strategy	90.909	11
+strategy	Insurance	share with overall ML strategy	71.429	14
+strategy	Non-bank lending	share with overall ML strategy	100.000	1
+strategy	Investment and capital markets	share with overall ML strategy	80.000	5
+strategy	FMIs, payments and other	share with overall ML strategy	90.000	10

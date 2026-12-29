@@ -1,0 +1,80 @@
+{
+  "_note": "Every open choice of the build, with its place in the report (Bank of England and Financial Conduct Authority, 'Machine learning in UK financial services', web report of 11 October 2022). Change a value here, never in the code.",
+  "input_file": "firms.csv",
+  "columns": {
+    "_place": "The real file is private and its column names are not known: map them here. One row per response (section 1.2: 71 responses).",
+    "firm": "firm_id",
+    "group": "group_id",
+    "regulator": "regulator",
+    "sector": "sector",
+    "uses_ml": "uses_ml",
+    "stages": ["apps_poc", "apps_rnd", "apps_pilot", "apps_deployed", "apps_critical"],
+    "apps_1y": "apps_1y",
+    "apps_3y": "apps_3y",
+    "strategy": "has_strategy"
+  },
+  "stage_labels": {
+    "_place": "Section 2.2, the five stages (i) to (v), in this order.",
+    "apps_poc": "Proof-of-concept or experimental",
+    "apps_rnd": "Front-line R&D or benchmarking",
+    "apps_pilot": "Pilot or small share of business area",
+    "apps_deployed": "Deployed across considerable share of business area",
+    "apps_critical": "Critical to business area"
+  },
+  "stage_groups": {
+    "_place": "Section 2.2: 'in deployment' = stages (iv) deployed and (v) critical; 'pre-deployment' = stages (i) and (ii).",
+    "in_deployment": ["apps_deployed", "apps_critical"],
+    "pre_deployment": ["apps_poc", "apps_rnd"]
+  },
+  "sectors": {
+    "_place": "Table A, section 1.2: the five sectors of the survey and report.",
+    "list": ["Banking", "Insurance", "Non-bank lending", "Investment and capital markets", "FMIs, payments and other"]
+  },
+  "yes_values": ["Y", "y", "Yes", "yes", "1"],
+  "no_values": ["N", "n", "No", "no", "0"],
+  "user_definition": {
+    "value": "any_application",
+    "options": "any_application | self_report",
+    "place": "Executive summary and section 2.1: 'using or developing ML applications'; Chart 1 legend 'Use ML'. any_application: at least one application at any of the five stages of section 2.2 (stage (i) counts as developing). self_report: the yes/no column uses_ml. The questionnaire is not published."
+  },
+  "share_base": {
+    "value": "all_respondents",
+    "options": "all_respondents | answered",
+    "place": "Executive summary: 'firms that responded to the survey'; section 1.2: 71 responses. answered: only firms whose answer to the use question is not blank."
+  },
+  "weights": {
+    "value": "none",
+    "options": "none | inverse_response_rate",
+    "place": "No weighting is stated; section 1.2 says the sample is not representative. inverse_response_rate weights each firm by sent over responded for its regulator (diagnostic only).",
+    "response_rates": {"_place": "Section 1.2: Bank 51 responses of 73 firms; FCA 20 of 95.", "Bank": [51, 73], "FCA": [20, 95]}
+  },
+  "unit": {
+    "value": "response",
+    "options": "response | one_per_group",
+    "place": "Section 1.2 counts responses (71). The report says nothing on several firms of one corporate group. one_per_group: one unit per group_id, a user if any member is."
+  },
+  "stage_share": {
+    "value": "pooled",
+    "options": "pooled | mean_of_firm_shares",
+    "place": "Section 2.2 and Charts 3 and 4: the share 'of ML applications' in deployment (share of applications, pooled over firms)."
+  },
+  "median_base": {
+    "value": "users",
+    "options": "users | all_respondents",
+    "place": "Chart 2, 'Median number of ML applications'; the base is not stated."
+  },
+  "growth": {
+    "value": "ratio_of_medians",
+    "options": "ratio_of_medians | median_of_ratios",
+    "place": "Section 2.1: the median number of applications 'expected to increase' over the next three years, overall and for insurance; the method is not stated."
+  },
+  "strategy_base": {
+    "value": "users",
+    "options": "users | all_respondents",
+    "place": "Executive summary: the strategy share is of 'respondents that use ML'; section 3.1 and Figure 1: of 'respondents in the 2022 survey'. The report states both."
+  },
+  "rounding": {
+    "value": "whole_percent_half_up",
+    "place": "All charts print whole percents."
+  }
+}

@@ -1,0 +1,5 @@
+CAUGHT	P1 base = ML users instead of all respondents (wrong filter)	8 checks failed: tiny headline default; tiny headline answered; tiny headline self_report; tiny headline self_report answered
+CAUGHT	P2 firms with proof-of-concept work only not counted as users (wrong definition)	13 checks failed: tiny headline default; tiny headline answered; tiny headline weighted; tiny headline one_per_group
+CAUGHT	P3 stage shares as mean of firm shares while the switch says pooled (wrong aggregation)	3 checks failed: tiny stages pooled All; tiny stages pooled Banking in_deployment; made-up stage shares = separate recount, add to 100, every sector
+CAUGHT	P4 sector read from the regulator column (wrong key)	3 checks failed: tiny chart1 by sector; tiny stages pooled Banking in_deployment; made-up stage shares = separate recount, add to 100, every sector
+CAUGHT	P5 median of firm ratios while the switch says ratio of medians (wrong aggregation)	3 checks failed: tiny medians users; tiny medians all_respondents; made-up median growth = separate recount
