@@ -5,8 +5,8 @@
 | Study | Machine learning in UK financial services |
 | Authors | Bank of England and Financial Conduct Authority, 2022 |
 | Version used | Web report of 11 October 2022, https://www.bankofengland.co.uk/report/2022/machine-learning-in-uk-financial-services |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the report's methodology, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the report's methodology, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.70 dollars at API list prices: 1.99 for the searches, the code and its checks and 1.71 for the second check and this repository |
